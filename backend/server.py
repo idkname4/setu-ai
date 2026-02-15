@@ -120,6 +120,13 @@ class AIModelAdapter:
             logger.error(f"Extraction error: {e}")
             raise HTTPException(status_code=500, detail=f"Extraction failed: {str(e)}")
 
+# Configure logging (before using logger)
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
+
 # Initialize AI Model
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY', '')
 if not EMERGENT_LLM_KEY:
