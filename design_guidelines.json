@@ -1,0 +1,197 @@
+{
+  "design_system": {
+    "name": "Setu-AI Design System",
+    "metaphor": "The Digital Bridge (Setu) - Connecting Paper to Pixels",
+    "identity": {
+      "tone": "Authoritative, Sovereign, Precise, Stable",
+      "aesthetic": "Swiss Government / Neo-Brutalist Enterprise",
+      "core_values": [
+        "Compliance-Ready",
+        "Vernacular-First",
+        "Zero-Hallucination",
+        "Sovereign-Secure"
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "bold": 700,
+        "black": 800
+      },
+      "scale": {
+        "display": "text-6xl font-extrabold tracking-tight",
+        "h1": "text-4xl font-bold tracking-tight",
+        "h2": "text-3xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-xs font-medium uppercase tracking-wider text-muted-foreground"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Sovereign Navy",
+          "hex": "#0F172A",
+          "tailwind": "bg-slate-900",
+          "description": "Deep, authoritative blue. Used for primary actions, headers, and branding."
+        },
+        "secondary": {
+          "name": "Paper White",
+          "hex": "#F8FAFC",
+          "tailwind": "bg-slate-50",
+          "description": "Slightly warm off-white. Reduces eye strain compared to pure white."
+        },
+        "accent": {
+          "name": "Bharat Orange",
+          "hex": "#EA580C",
+          "tailwind": "bg-orange-600",
+          "description": "Used sparingly for 'Attention Needed' or 'Action Required'."
+        },
+        "success": {
+          "name": "Compliance Green",
+          "hex": "#15803D",
+          "tailwind": "bg-green-700",
+          "description": "Used for 'Verified', 'Completed', 'Secure'."
+        },
+        "error": {
+          "name": "Redaction Red",
+          "hex": "#B91C1C",
+          "tailwind": "bg-red-700",
+          "description": "Used for 'PII Detected', 'Failed', 'Critical Alert'."
+        }
+      },
+      "theme_mode": "light",
+      "backgrounds": {
+        "app_bg": "bg-slate-50",
+        "card_bg": "bg-white",
+        "sidebar_bg": "bg-slate-900 text-white"
+      }
+    },
+    "layout": {
+      "grid_system": "Mode B: High Density Grid",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "spacing": {
+        "section_gap": "py-12",
+        "component_gap": "gap-6",
+        "internal_padding": "p-6"
+      },
+      "border_radius": {
+        "default": "rounded-sm",
+        "card": "rounded-md",
+        "button": "rounded-md"
+      },
+      "shadows": {
+        "card": "shadow-sm border border-slate-200",
+        "dropdown": "shadow-lg border border-slate-200",
+        "focus": "ring-2 ring-slate-900 ring-offset-2"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-slate-900 text-white hover:bg-slate-800 shadow-sm font-medium",
+        "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 font-medium",
+        "destructive": "bg-red-600 text-white hover:bg-red-700 shadow-sm font-medium",
+        "ghost": "hover:bg-slate-100 text-slate-700"
+      },
+      "cards": {
+        "style": "bg-white border border-slate-200 shadow-sm rounded-lg overflow-hidden",
+        "header": "px-6 py-4 border-b border-slate-100 bg-slate-50/50",
+        "body": "p-6"
+      },
+      "inputs": {
+        "style": "flex h-10 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      },
+      "badges": {
+        "success": "inline-flex items-center rounded-full border border-green-200 px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-green-700 bg-green-50",
+        "warning": "inline-flex items-center rounded-full border border-orange-200 px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-orange-700 bg-orange-50",
+        "error": "inline-flex items-center rounded-full border border-red-200 px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-red-700 bg-red-50",
+        "neutral": "inline-flex items-center rounded-full border border-slate-200 px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 text-slate-700 bg-slate-50"
+      }
+    },
+    "visual_enhancers": {
+      "textures": "Use subtle noise overlays on solid backgrounds to mimic paper texture.",
+      "borders": "Use 1px solid borders (slate-200) to define structure. Avoid soft shadows for layout definition; use borders instead.",
+      "glassmorphism": "Use sparingly. Only for sticky headers or modal overlays. High blur (backdrop-blur-md), white tint (bg-white/80), and a crisp border.",
+      "motion": {
+        "type": "Reduced Motion / Professional",
+        "duration": "duration-200",
+        "easing": "ease-out",
+        "hover": "translate-y-[-1px] shadow-md"
+      }
+    },
+    "assets": {
+      "images": {
+        "hero_background": {
+          "url": "https://images.unsplash.com/photo-1770520216765-40fdf4f65b30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBuZXR3b3JrJTIwY29ubmVjdGlvbiUyMGJsdWUlMjB3aGl0ZXxlbnwwfHx8fDE3NzExNTM4NzN8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Abstract digital network connecting nodes, representing Setu (Bridge)",
+          "usage": "Hero section background, subtle overlay opacity-10"
+        },
+        "login_sidebar": {
+          "url": "https://images.unsplash.com/photo-1642097972624-6ed84e4fe099?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjBuZXR3b3JrJTIwY29ubmVjdGlvbiUyMGJsdWUlMjB3aGl0ZXxlbnwwfHx8fDE3NzExNTM4NzN8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Structured blue abstract geometry",
+          "usage": "Login page side panel background"
+        },
+        "user_avatars": [
+          {
+            "url": "https://images.unsplash.com/photo-1737574994780-e31827afaed7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBwcm9mZXNzaW9uYWwlMjBvZmZpY2UlMjB3b3JrZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzExNTM4Njd8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Professional Indian male office worker",
+            "usage": "Dashboard user profile, Testimonials"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1627401632925-a4c565d08a80?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBwcm9mZXNzaW9uYWwlMjBvZmZpY2UlMjB3b3JrZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzExNTM4Njd8MA&ixlib=rb-4.1.0&q=85",
+            "alt": "Professional Indian male standing",
+            "usage": "Team section, About page"
+          }
+        ]
+      },
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px (thin, precise)",
+        "color": "text-slate-600"
+      }
+    },
+    "accessibility": {
+      "contrast": "WCAG AA Compliant (4.5:1 minimum for normal text)",
+      "focus_states": "Visible focus rings on all interactive elements",
+      "aria_labels": "Mandatory for all icon-only buttons"
+    },
+    "instructions_to_main_agent": [
+      "DO NOT use gradients for backgrounds. Use solid colors or subtle noise textures.",
+      "DO NOT use rounded-full buttons unless it's a 'pill' badge. Use rounded-md for standard buttons.",
+      "Use 'Manrope' font for all headings. If not available, use 'Inter' with font-weight 700.",
+      "Ensure all forms have clear labels and helper text. This is a government app; clarity is paramount.",
+      "The 'Dashboard' should look like a 'Cockpit' - high density, clear metrics, no wasted space.",
+      "Use the 'Sovereign Navy' (slate-900) for the sidebar navigation to anchor the design.",
+      "For the 'Upload' section, use a large, dashed border area with a clear 'Drop files here' message.",
+      "Implement a 'Confidence Score' visualizer using a progress bar with color coding (Green > 90%, Orange > 70%, Red < 70%)."
+    ],
+    "universal_guidelines": [
+      "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+      "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+      "Create depth through layered design elements with z-index hierarchy",
+      "Use glass-morphism effects with backdrop filters (12-24px blur)",
+      "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+      "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+      "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+      "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+      "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+      "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+      "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+      "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+      "Prioritize using pre-existing components from src/components/ui when applicable",
+      "Create new components that match the style and conventions of existing components when needed",
+      "Examine existing components to understand the project's component patterns before creating new ones",
+      "Components MUST use named exports (export const ComponentName = ...)",
+      "Pages MUST use default exports (export default function PageName() {...})",
+      "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+    ]
+  }
+}
